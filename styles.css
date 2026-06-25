@@ -184,6 +184,8 @@ a { color: inherit; text-decoration: none; }
 .tl__head h3 { font-size: 1.15rem; }
 .tl__date { font-family: "JetBrains Mono", monospace; font-size: .82rem; color: var(--text-soft); white-space: nowrap; }
 .tl__org { color: var(--accent); font-weight: 600; font-size: .92rem; margin: 4px 0 12px; }
+.tl__org a { text-decoration: none; border-bottom: 1px solid transparent; transition: border-color .15s ease; }
+.tl__org a:hover { border-bottom-color: currentColor; }
 .tl__points { list-style: none; display: grid; gap: 8px; }
 .tl__points li { color: var(--text-soft); padding-left: 18px; position: relative; }
 .tl__points li::before { content: "›"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
