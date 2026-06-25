@@ -128,6 +128,15 @@ a { color: inherit; text-decoration: none; }
 }
 .hero__lede { font-size: 1.08rem; color: var(--text-soft); max-width: 620px; margin-top: 8px; }
 .hero__lede strong { color: var(--text); }
+.hero__motto {
+  margin-top: 22px; padding: 12px 20px; max-width: 620px;
+  border-left: 3px solid var(--accent);
+  font-size: 1.02rem; font-weight: 600; color: var(--text); line-height: 1.5;
+}
+.hero__motto span {
+  display: block; margin-top: 4px;
+  font-size: .86rem; font-weight: 400; font-style: italic; color: var(--text-soft);
+}
 .hero__cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
 
 /* ---------------- STATS ---------------- */
