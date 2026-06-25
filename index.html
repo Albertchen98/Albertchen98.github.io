@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Xuyang Chen — Generative AI Researcher &amp; Engineer</title>
+  <meta name="description" content="Xuyang Chen — Industrial Ph.D. researcher (TUM × Huawei Munich) working on video diffusion, world models, 3D Gaussian Splatting, and large-scale training & inference optimization." />
+  <meta name="author" content="Xuyang Chen" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Xuyang Chen — Generative AI Researcher & Engineer" />
+  <meta property="og:description" content="Video diffusion · World models · 3D / Neural rendering · Large-scale training & inference optimization." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ====================== NAV ====================== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__brand">XC</a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#publications">Publications</a>
+        <a href="#skills">Skills</a>
+      </nav>
+      <div class="nav__actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle theme">
+          <span class="theme-icon"></span>
+        </button>
+        <a href="#contact" class="btn btn--sm">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====================== HERO ====================== -->
+  <main id="top">
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <img class="hero__avatar" src="avatar.webp" alt="Xuyang Chen" width="120" height="120" />
+        <p class="hero__eyebrow">Munich, Germany · Open to opportunities</p>
+        <h1 class="hero__name">Xuyang Chen</h1>
+        <p class="hero__role">Generative AI Researcher &amp; Engineer</p>
+        <p class="hero__tags">
+          <span>Video Diffusion</span><span>World Models</span><span>3D / Neural Rendering</span><span>Large-Scale Training &amp; Inference</span>
+        </p>
+        <p class="hero__lede">
+          Industrial Ph.D. researcher at <strong>TUM × Huawei Munich</strong>, combining publications with
+          production-oriented experience in model training, adaptation, and deployment.
+        </p>
+        <div class="hero__cta">
+          <a class="btn" href="mailto:chenxuyang98@gmail.com">Get in touch</a>
+          <a class="btn btn--ghost" href="https://scholar.google.com/citations?user=NOsYwHQAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+          <a class="btn btn--ghost" href="https://linkedin.com/in/xuyang-chen-16324b160" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== ABOUT ====================== -->
+    <section id="about" class="container section">
+      <h2 class="section__title"><span class="section__idx">01</span> About</h2>
+      <div class="about reveal">
+        <div class="about__card">
+          <h3>Research Focus</h3>
+          <p>Perception, image / video diffusion for sim-to-real generation, and neural rendering / 3D Gaussian Splatting.</p>
+        </div>
+        <div class="about__card">
+          <h3>Engineering &amp; Systems</h3>
+          <p>Distributed training for generative models with PyTorch / Diffusers, DeepSpeed, Megatron-LM, and SLURM; inference deployment with TensorRT, vLLM serving, FP8 quantization, and custom CUDA operators.</p>
+        </div>
+        <div class="about__card">
+          <h3>Education</h3>
+          <ul class="edu">
+            <li><strong>Ph.D.</strong> Generative AI &amp; Computer Vision — TUM × Huawei Munich <span>2022–now</span></li>
+            <li><strong>M.Sc.</strong> Mechatronics, Robotics &amp; Automation — KIT <span>2018–2022</span></li>
+            <li><strong>B.Eng.</strong> Welding Technology &amp; Engineering — HIT <span>2013–2017</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== EXPERIENCE ====================== -->
+    <section id="experience" class="container section">
+      <h2 class="section__title"><span class="section__idx">02</span> Experience</h2>
+      <div class="timeline">
+        <article class="tl reveal">
+          <div class="tl__head">
+            <h3>Industrial Ph.D. Researcher</h3>
+            <span class="tl__date">Jun 2022 – Present</span>
+          </div>
+          <p class="tl__org">Huawei Munich Research Center × TUM · Munich, Germany</p>
+          <ul class="tl__points">
+            <li>Industrial Ph.D. researcher in Huawei Munich's generative AI / computer vision group, bridging research prototypes with production-oriented model training and deployment.</li>
+            <li><strong>Research:</strong> perception; image / video diffusion for generation and sim-to-real adaptation; neural rendering and 3D Gaussian Splatting.</li>
+            <li><strong>Engineering:</strong> distributed model training with PyTorch / Diffusers, DeepSpeed, Megatron-LM, SLURM; inference optimization with TensorRT, vLLM, FP8 quantization, custom CUDA operators, diffusion distillation, LoRA, and Dockerized environments.</li>
+          </ul>
+        </article>
+
+        <article class="tl reveal">
+          <div class="tl__head">
+            <h3>Master's Thesis — Video Perception</h3>
+            <span class="tl__date">Oct 2021 – Apr 2022</span>
+          </div>
+          <p class="tl__org">Porsche AG · Weissach, Germany</p>
+          <ul class="tl__points">
+            <li>Video object detection with spatiotemporal Transformers; cross-frame attention for temporal coherence in automotive perception.</li>
+          </ul>
+        </article>
+
+        <article class="tl reveal">
+          <div class="tl__head">
+            <h3>Research Intern — Radar Perception &amp; Tracking</h3>
+            <span class="tl__date">Nov 2020 – May 2021</span>
+          </div>
+          <p class="tl__org">Sony Electronics · Stuttgart, Germany</p>
+          <ul class="tl__points">
+            <li>Deep-learning detection on sparse automotive radar point clouds; JIPDA multi-target tracking.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================== PUBLICATIONS ====================== -->
+    <section id="publications" class="container section">
+      <h2 class="section__title"><span class="section__idx">03</span> Publications</h2>
+      <p class="pub__meta">Published: 4 · Under review: 4 &nbsp;·&nbsp; <strong>bold</strong> = me · * = equal/co-first · corr. = corresponding author</p>
+      <ul class="pubs">
+        <li class="reveal"><span class="pub__venue">ECCV 2026</span>
+          <div class="pub__body">
+            <p><strong>SemCityLoc</strong>: Aerial 6DoF Localization Using Semantic 3D City Models. <em>J. Mao, <strong>Xuyang Chen</strong>, et al.</em></p>
+            <div class="pub__links"><a href="https://albertchen98.github.io/SemCityLoc" target="_blank" rel="noopener">Link ↗</a></div>
+          </div></li>
+        <li class="reveal"><span class="pub__venue pub__venue--review">Under review</span>
+          <div class="pub__body">
+            <p><strong>Driving with DINO</strong>: Vision Foundation Features as a Unified Bridge for Sim-to-Real Generation in Autonomous Driving. <em><strong>Xuyang Chen</strong> et al.</em></p>
+            <div class="pub__links"><a href="https://albertchen98.github.io/DwD-project/" target="_blank" rel="noopener">Link ↗</a></div>
+          </div></li>
+        <li class="reveal"><span class="pub__venue pub__venue--review">Under review</span>
+          <div class="pub__body">
+            <p><strong>CinemaTraj</strong>: Composing Atomic Camera Trajectories for 3D Scenes with LLM Agents. <em>Q. Li*, <strong>Xuyang Chen</strong>*, et al.</em> (patent disclosure submitted)</p>
+          </div></li>
+        <li class="reveal"><span class="pub__venue">ACL 2026</span>
+          <div class="pub__body">
+            <p>Constructing Coherent Spatial Memory in LLM Agents through Graph Rectification. <em>P. Zhang, <strong>Xuyang Chen</strong>, et al.</em> (Main)</p>
+            <div class="pub__links"><a href="https://github.com/nitpicker55555/MapRepair" target="_blank" rel="noopener">Link ↗</a></div>
+          </div></li>
+        <li class="reveal"><span class="pub__venue">ICASSP 2026</span>
+          <div class="pub__body">
+            <p><strong>DreamFragment</strong>: Instance-Aware Text-to-3D Generation for Compositional Multi-Object Scenes. <em>Z. Yang et al. (<strong>Xuyang Chen</strong>, corr.)</em> (Oral)</p>
+            <div class="pub__links"><a href="https://ieeexplore.ieee.org/document/11460719" target="_blank" rel="noopener">Link ↗</a></div>
+          </div></li>
+        <li class="reveal"><span class="pub__venue pub__venue--review">Under review</span>
+          <div class="pub__body">
+            <p><strong>MeSS</strong>: City Mesh-Guided Outdoor Scene Generation with Cross-View Consistent Diffusion. <em><strong>Xuyang Chen</strong> et al.</em></p>
+            <div class="pub__links"><a href="https://albertchen98.github.io/mess/" target="_blank" rel="noopener">Link ↗</a></div>
+          </div></li>
+        <li class="reveal"><span class="pub__venue pub__venue--review">Under review</span>
+          <div class="pub__body">
+            <p><strong>DynamicDriver</strong>: LiDAR &amp; Optical Flow Fusion-Based Generalizable Gaussian Splatting for Lane Switching. <em>H. Han, <strong>Xuyang Chen</strong>, et al.</em></p>
+          </div></li>
+        <li class="reveal"><span class="pub__venue">AAAI 2024</span>
+          <div class="pub__body">
+            <p><strong>Box2Poly</strong>: Memory-Efficient Polygon Prediction of Arbitrarily Shaped and Rotated Text. <em><strong>Xuyang Chen</strong> et al.</em></p>
+            <div class="pub__links"><a href="https://arxiv.org/abs/2309.11248" target="_blank" rel="noopener">Link ↗</a></div>
+          </div></li>
+      </ul>
+    </section>
+
+    <!-- ====================== SKILLS ====================== -->
+    <section id="skills" class="container section">
+      <h2 class="section__title"><span class="section__idx">04</span> Technical Skills</h2>
+      <div class="grid grid--2">
+        <div class="skillset reveal"><h3>Training Systems</h3><div class="chips chips--lg"><span>PyTorch</span><span>Diffusers</span><span>DeepSpeed</span><span>Megatron-LM</span><span>FSDP / DDP</span><span>TP / PP / CP parallelism</span><span>SLURM</span><span>Weights &amp; Biases</span></div></div>
+        <div class="skillset reveal"><h3>Inference &amp; Deployment</h3><div class="chips chips--lg"><span>TensorRT</span><span>ONNX</span><span>vLLM</span><span>Custom CUDA operators</span><span>FP8 quantization</span><span>Diffusion distillation</span><span>LoRA</span><span>Docker</span></div></div>
+        <div class="skillset reveal"><h3>Generative Models</h3><div class="chips chips--lg"><span>Video diffusion</span><span>Image diffusion</span><span>Rectified Flow</span><span>Stable Diffusion</span><span>CogVideoX</span><span>NVIDIA Cosmos-Transfer</span><span>FLUX.dev</span></div></div>
+        <div class="skillset reveal"><h3>3D / Vision &amp; Languages</h3><div class="chips chips--lg"><span>3D Gaussian Splatting</span><span>Neural rendering</span><span>Open-vocabulary 3D</span><span>Object detection</span><span>Python</span><span>C++</span><span>CUDA</span><span>EN / DE / 中文</span></div></div>
+      </div>
+    </section>
+
+    <!-- ====================== CONTACT ====================== -->
+    <section id="contact" class="container section">
+      <div class="contact reveal">
+        <h2>Let's build something.</h2>
+        <p>Open to research &amp; engineering roles in generative AI, 3D / vision, and large-scale model systems.</p>
+        <div class="contact__links">
+          <a class="btn" href="mailto:chenxuyang98@gmail.com">chenxuyang98@gmail.com</a>
+          <a class="btn btn--ghost" href="https://linkedin.com/in/xuyang-chen-16324b160" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn--ghost" href="https://scholar.google.com/citations?user=NOsYwHQAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year"></span> Xuyang Chen</span>
+      <span>Munich, Germany</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
