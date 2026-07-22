@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Xuyang Chen — Generative AI Researcher &amp; Engineer</title>
+  <title>Xuyang Chen (陈旭阳) — Generative AI Researcher &amp; Engineer</title>
   <meta name="description" content="Xuyang Chen — Industrial Ph.D. researcher (TUM × Huawei Munich) working on video diffusion, world models, 3D Gaussian Splatting, and large-scale training & inference optimization." />
   <meta name="author" content="Xuyang Chen" />
 
@@ -50,7 +50,7 @@
       <div class="container hero__inner">
         <img class="hero__avatar" src="avatar.webp" alt="Xuyang Chen" width="120" height="120" />
         <p class="hero__eyebrow">Munich, Germany · Open to opportunities</p>
-        <h1 class="hero__name">Xuyang Chen</h1>
+        <h1 class="hero__name">Xuyang Chen <span class="hero__name-cn">陈旭阳</span></h1>
         <p class="hero__role">Generative AI Researcher &amp; Engineer</p>
         <p class="hero__tags">
           <span>Video Diffusion</span><span>World Models</span><span>3D / Neural Rendering</span><span>Large-Scale Training &amp; Inference</span>
@@ -76,6 +76,16 @@
     <section id="about" class="container section">
       <h2 class="section__title"><span class="section__idx">01</span> About</h2>
       <div class="about reveal">
+        <div class="about__card about__card--full">
+          <h3>My Journey</h3>
+          <p>I was born in a small village in rural China. Driven by little more than my own motivation, I worked my way step by step — to school in the city, then to Harbin Institute of Technology, and on to Germany for graduate study, all the way to a Ph.D.</p>
+          <p>My background is unusually mixed: mechanical engineering at HIT, control and mechatronics at KIT, and now a Ph.D. centered on computer vision and generative AI at TUM × Huawei Munich. Each switch meant building the technical stack of a new field almost from scratch — and I have done it quickly every time. If there is one through-line in my path, it is adaptability: I learn fast, and I turn what I learn into working systems.</p>
+          <ul class="edu">
+            <li><img class="edu__logo" src="logo-tum.png" alt="TUM logo" loading="lazy" /><strong>Ph.D.</strong> Generative AI &amp; Computer Vision — TUM × Huawei Munich <span>2022–now</span></li>
+            <li><img class="edu__logo" src="logo-kit.svg" alt="KIT logo" loading="lazy" /><strong>M.Sc.</strong> Mechatronics, Robotics &amp; Automation — KIT <span>2018–2022</span></li>
+            <li><img class="edu__logo" src="logo-hit.png" alt="HIT logo" loading="lazy" /><strong>B.Eng.</strong> Welding Technology &amp; Engineering — HIT <span>2013–2017</span></li>
+          </ul>
+        </div>
         <div class="about__card">
           <h3>Research Focus</h3>
           <p>Perception, image / video diffusion for sim-to-real generation, and neural rendering / 3D Gaussian Splatting.</p>
@@ -83,14 +93,6 @@
         <div class="about__card">
           <h3>Engineering &amp; Systems</h3>
           <p>Distributed training for generative models with PyTorch / Diffusers, DeepSpeed, Megatron-LM, and SLURM; inference deployment with TensorRT, vLLM serving, FP8 quantization, and custom CUDA operators.</p>
-        </div>
-        <div class="about__card">
-          <h3>Education</h3>
-          <ul class="edu">
-            <li><img class="edu__logo" src="logo-tum.png" alt="TUM logo" loading="lazy" /><strong>Ph.D.</strong> Generative AI &amp; Computer Vision — TUM × Huawei Munich <span>2022–now</span></li>
-            <li><img class="edu__logo" src="logo-kit.svg" alt="KIT logo" loading="lazy" /><strong>M.Sc.</strong> Mechatronics, Robotics &amp; Automation — KIT <span>2018–2022</span></li>
-            <li><img class="edu__logo" src="logo-hit.png" alt="HIT logo" loading="lazy" /><strong>B.Eng.</strong> Welding Technology &amp; Engineering — HIT <span>2013–2017</span></li>
-          </ul>
         </div>
       </div>
     </section>
@@ -139,12 +141,12 @@
     <!-- ====================== PUBLICATIONS ====================== -->
     <section id="publications" class="container section">
       <h2 class="section__title"><span class="section__idx">03</span> Publications</h2>
-      <p class="pub__meta">Published: 7 · Under review: 1 &nbsp;·&nbsp; <strong>bold</strong> = me · * = equal/co-first · corr. = corresponding author</p>
+      <p class="pub__meta">Published: 8 &nbsp;·&nbsp; <strong>bold</strong> = me · * = equal/co-first · corr. = corresponding author</p>
       <ul class="pubs">
-        <li class="reveal"><span class="pub__venue">ECCV 2026</span>
+        <li class="reveal"><span class="pub__venue">GCPR 2026</span>
           <div class="pub__body">
-            <p><strong>SemCityLoc</strong>: Aerial 6DoF Localization Using Semantic 3D City Models. <em>J. Mao, <strong>Xuyang Chen</strong>, et al.</em></p>
-            <div class="pub__links"><a href="https://albertchen98.github.io/SemCityLoc" target="_blank" rel="noopener">Link ↗</a></div>
+            <p><strong>MeSS</strong>: City Mesh-Guided Outdoor Scene Generation with Cross-View Consistent Diffusion. <em><strong>Xuyang Chen</strong> et al.</em></p>
+            <div class="pub__links"><a href="https://albertchen98.github.io/mess/" target="_blank" rel="noopener">Link ↗</a></div>
           </div></li>
         <li class="reveal"><span class="pub__venue">ACM MM 2026</span>
           <div class="pub__body">
@@ -156,6 +158,15 @@
             <p><strong>CinemaTraj</strong>: Composing Atomic Camera Trajectories for 3D Scenes with LLM Agents. <em>Q. Li*, <strong>Xuyang Chen</strong>*, et al.</em> (patent disclosure submitted)</p>
             <div class="pub__links"><a href="https://cinematraj.github.io/" target="_blank" rel="noopener">Link ↗</a></div>
           </div></li>
+        <li class="reveal"><span class="pub__venue">ACM MM 2026</span>
+          <div class="pub__body">
+            <p><strong>DynamicDriver</strong>: LiDAR &amp; Optical Flow Fusion-Based Generalizable Gaussian Splatting for Lane Switching. <em>H. Han, <strong>Xuyang Chen</strong>, et al.</em></p>
+          </div></li>
+        <li class="reveal"><span class="pub__venue">ECCV 2026</span>
+          <div class="pub__body">
+            <p><strong>SemCityLoc</strong>: Aerial 6DoF Localization Using Semantic 3D City Models. <em>J. Mao, <strong>Xuyang Chen</strong>, et al.</em></p>
+            <div class="pub__links"><a href="https://albertchen98.github.io/SemCityLoc" target="_blank" rel="noopener">Link ↗</a></div>
+          </div></li>
         <li class="reveal"><span class="pub__venue">ACL 2026</span>
           <div class="pub__body">
             <p>Constructing Coherent Spatial Memory in LLM Agents through Graph Rectification. <em>P. Zhang, <strong>Xuyang Chen</strong>, et al.</em> (Main)</p>
@@ -165,15 +176,6 @@
           <div class="pub__body">
             <p><strong>DreamFragment</strong>: Instance-Aware Text-to-3D Generation for Compositional Multi-Object Scenes. <em>Z. Yang et al. (<strong>Xuyang Chen</strong>, corr.)</em> (Oral)</p>
             <div class="pub__links"><a href="https://ieeexplore.ieee.org/document/11460719" target="_blank" rel="noopener">Link ↗</a></div>
-          </div></li>
-        <li class="reveal"><span class="pub__venue pub__venue--review">Under review</span>
-          <div class="pub__body">
-            <p><strong>MeSS</strong>: City Mesh-Guided Outdoor Scene Generation with Cross-View Consistent Diffusion. <em><strong>Xuyang Chen</strong> et al.</em></p>
-            <div class="pub__links"><a href="https://albertchen98.github.io/mess/" target="_blank" rel="noopener">Link ↗</a></div>
-          </div></li>
-        <li class="reveal"><span class="pub__venue">ACM MM 2026</span>
-          <div class="pub__body">
-            <p><strong>DynamicDriver</strong>: LiDAR &amp; Optical Flow Fusion-Based Generalizable Gaussian Splatting for Lane Switching. <em>H. Han, <strong>Xuyang Chen</strong>, et al.</em></p>
           </div></li>
         <li class="reveal"><span class="pub__venue">AAAI 2024</span>
           <div class="pub__body">
